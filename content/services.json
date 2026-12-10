@@ -1,0 +1,1012 @@
+[
+  {
+    "slug": "support",
+    "short": "Managed IT support",
+    "title": "IT Support & Managed IT Services",
+    "category": "Infrastructure",
+    "kicker": "Workplace operations",
+    "headline": "Keep everyday IT working.",
+    "intro": "A workstation that will not start can hold up an entire team. Bring device faults, account requests and recurring maintenance into one support plan that fits the way your people work.",
+    "summary": "Practical support for users, workstations and routine IT maintenance.",
+    "problem": "When issues arrive through different channels and nobody owns the inventory, the same faults keep interrupting work. We connect each request to a device, a user and a clear next action.",
+    "outcomes": [
+      "A known point of contact for user and device issues",
+      "An inventory that supports maintenance and replacement decisions",
+      "Clear handover notes when a fault needs onsite attention"
+    ],
+    "groups": [
+      {
+        "title": "Help for your team",
+        "items": [
+          "Remote IT support",
+          "Onsite IT support",
+          "Desktop and laptop troubleshooting",
+          "Windows and Ubuntu support"
+        ]
+      },
+      {
+        "title": "Device and account care",
+        "items": [
+          "OS and software installation",
+          "IT asset inventory",
+          "User and access management"
+        ]
+      },
+      {
+        "title": "Planned support",
+        "items": [
+          "Preventive maintenance",
+          "IT AMC",
+          "Monthly IT support"
+        ]
+      }
+    ],
+    "processTitle": "From a support request to a maintained device",
+    "steps": [
+      {
+        "title": "Capture the issue",
+        "body": "Record the affected user, device, symptoms and business impact. Prioritise the work with the person responsible."
+      },
+      {
+        "title": "Choose the support route",
+        "body": "Start with remote diagnosis where practical. Agree an onsite visit for hardware, cabling or other hands-on work."
+      },
+      {
+        "title": "Verify and document",
+        "body": "Ask the user to repeat the task that failed, record the resolution and add recurring checks to the maintenance plan."
+      }
+    ],
+    "stack": [
+      "Windows",
+      "Ubuntu",
+      "Desktop and laptop hardware",
+      "User accounts",
+      "Asset inventories"
+    ],
+    "faqs": [
+      {
+        "q": "What should I include in a support enquiry?",
+        "a": "Tell us which device or application is affected, what you expected to happen, and how many people are affected. A screenshot with private details removed can help."
+      },
+      {
+        "q": "Can I combine remote and onsite support?",
+        "a": "Yes. We can scope a combination of remote troubleshooting and hands-on visits. Location, visit arrangements, covered devices and support hours are agreed before work begins."
+      },
+      {
+        "q": "What does an annual maintenance contract cover?",
+        "a": "The scope can include an equipment register, preventive checks and an agreed route for reporting faults. Coverage, spare parts, response terms and exclusions are defined in the proposal."
+      }
+    ],
+    "related": [
+      "hardware",
+      "servers",
+      "network"
+    ],
+    "message": "Hello Sentrobyte, I need assistance with IT support and maintenance.",
+    "diagram": {
+      "title": "A support request through to handover",
+      "nodes": [
+        "User request",
+        "Device triage",
+        "Resolution",
+        "Maintenance record"
+      ]
+    },
+    "art": "support",
+    "icon": "support"
+  },
+  {
+    "slug": "network",
+    "short": "Network infrastructure",
+    "title": "IT Infrastructure & Network Solutions",
+    "category": "Infrastructure",
+    "kicker": "Network architecture",
+    "headline": "Connect every corner of the office.",
+    "intro": "An office network starts with the floor plan, the applications people use and the places coverage matters. We bring the physical cabling and logical network design into one documented system.",
+    "summary": "Office LAN, WAN and wireless networks from planning through handover.",
+    "problem": "Dropped calls, crowded Wi-Fi and unlabeled cabling can look like the same problem from a user's desk. We trace the path from the endpoint to the gateway to identify where the connection breaks down.",
+    "outcomes": [
+      "A network map that makes faults easier to trace",
+      "Wireless coverage planned around desks, meeting rooms and shared spaces",
+      "Documented ports and configuration records for future moves"
+    ],
+    "groups": [
+      {
+        "title": "Design and deployment",
+        "items": [
+          "LAN and WAN design",
+          "Office network setup",
+          "Network architecture",
+          "Wi-Fi and access point deployment"
+        ]
+      },
+      {
+        "title": "Physical infrastructure",
+        "items": [
+          "Structured cabling",
+          "Rack management",
+          "Router and switch configuration"
+        ]
+      },
+      {
+        "title": "Connectivity and changes",
+        "items": [
+          "Firewall integration",
+          "Office network relocation",
+          "Network troubleshooting and optimization"
+        ]
+      }
+    ],
+    "processTitle": "Follow the path from desk to gateway",
+    "steps": [
+      {
+        "title": "Survey the site",
+        "body": "Map rooms, cable runs, wireless coverage, application needs and upstream connections."
+      },
+      {
+        "title": "Design and stage",
+        "body": "Choose access point locations, switch capacity and network segments. Prepare configuration and port schedules before installation."
+      },
+      {
+        "title": "Trace and test",
+        "body": "Check wired and wireless access from representative locations. Deliver the topology, port labels and configuration handover."
+      }
+    ],
+    "stack": [
+      "Cisco",
+      "TP-Link",
+      "Ubiquiti",
+      "Ethernet",
+      "Wi-Fi",
+      "VLANs",
+      "LAN and WAN"
+    ],
+    "faqs": [
+      {
+        "q": "Can you plan networking for a new office?",
+        "a": "Yes. Share a floor plan, approximate user and device counts, meeting room requirements and the proposed internet connection. These inputs guide the initial design."
+      },
+      {
+        "q": "Can existing switches and access points stay in place?",
+        "a": "We review port capacity, wireless coverage, management access and equipment condition. The design identifies what can be reused and what limits the required network."
+      },
+      {
+        "q": "How do you approach a relocation?",
+        "a": "We map the current network, plan cabling and connectivity at the new site, and agree the move sequence and validation checks before disconnecting equipment."
+      }
+    ],
+    "related": [
+      "security",
+      "servers",
+      "consulting"
+    ],
+    "message": "Hello Sentrobyte, I need assistance with IT networking and infrastructure.",
+    "diagram": {
+      "title": "An illustrative office connection",
+      "nodes": [
+        "Workstation",
+        "Access switch",
+        "Firewall",
+        "WAN uplink"
+      ]
+    },
+    "art": "network",
+    "icon": "network"
+  },
+  {
+    "slug": "servers",
+    "short": "Servers & virtualization",
+    "title": "System Administration & Server Management",
+    "category": "Infrastructure",
+    "kicker": "Compute and identity",
+    "headline": "Give every workload a reliable home.",
+    "intro": "Identity, file access and business applications often depend on the same small group of servers. We map those dependencies before installing, changing or migrating a workload.",
+    "summary": "Windows, Linux and virtual infrastructure with documented operating procedures.",
+    "problem": "An undocumented dependency can turn a routine server change into an application outage. We establish what runs where, who relies on it and how to recover before agreeing the change window.",
+    "outcomes": [
+      "An inventory of hosts, virtual machines and service owners",
+      "Repeatable administration for accounts, packages and policies",
+      "A migration or maintenance plan with verification and recovery steps"
+    ],
+    "groups": [
+      {
+        "title": "Windows Server",
+        "items": [
+          "Windows Server installation",
+          "Active Directory",
+          "Domain Controller",
+          "DNS and DHCP",
+          "Group Policy",
+          "User and group management",
+          "File and print servers",
+          "Server maintenance"
+        ]
+      },
+      {
+        "title": "Linux administration",
+        "items": [
+          "Ubuntu, Debian and enterprise Linux administration",
+          "SSH configuration",
+          "User and permission management",
+          "Package and service management",
+          "Apache and Nginx",
+          "LAMP and LEMP environments",
+          "Linux hardening",
+          "Shell scripting",
+          "Logs and scheduled tasks"
+        ]
+      },
+      {
+        "title": "Virtualization",
+        "items": [
+          "VMware ESXi",
+          "Proxmox VE",
+          "Hyper-V",
+          "Virtual machine deployment",
+          "VM migration and management",
+          "Resource optimization"
+        ]
+      }
+    ],
+    "processTitle": "Prepare, change and verify a workload",
+    "steps": [
+      {
+        "title": "Establish dependencies",
+        "body": "Record identity services, IP addressing, storage, application connections and backup coverage."
+      },
+      {
+        "title": "Prepare the change",
+        "body": "Select a host or virtual environment, check resource headroom and agree maintenance and rollback arrangements."
+      },
+      {
+        "title": "Prove the service",
+        "body": "Verify login, name resolution, file access or application behaviour with its owner. Record configuration and routine operating tasks."
+      }
+    ],
+    "stack": [
+      "Windows Server",
+      "Active Directory",
+      "Ubuntu",
+      "Debian",
+      "Apache",
+      "Nginx",
+      "VMware ESXi",
+      "Proxmox VE",
+      "Hyper-V"
+    ],
+    "faqs": [
+      {
+        "q": "Can you manage a mixed Windows and Linux environment?",
+        "a": "Yes. We review the role of each system, including identity, name resolution, permissions and application hosting, then agree which administration tasks belong in scope."
+      },
+      {
+        "q": "Can a workload move between virtual hosts?",
+        "a": "We review hypervisor compatibility, disk format, networking, backup coverage and downtime constraints before planning a migration."
+      },
+      {
+        "q": "What information is useful before a server review?",
+        "a": "Prepare a list of physical hosts, virtual machines, operating systems and business services, along with the owner of each workload. Share access credentials only through an agreed secure process."
+      }
+    ],
+    "related": [
+      "storage",
+      "cloud",
+      "support"
+    ],
+    "message": "Hello Sentrobyte, I would like to discuss server administration and virtualization.",
+    "diagram": {
+      "title": "Where a virtual workload runs",
+      "nodes": [
+        "Physical host",
+        "Hypervisor",
+        "Virtual machine",
+        "Business service"
+      ]
+    },
+    "art": "servers",
+    "icon": "servers"
+  },
+  {
+    "slug": "hardware",
+    "short": "Hardware & equipment",
+    "title": "Computer Hardware & IT Equipment Solutions",
+    "category": "Infrastructure",
+    "kicker": "The physical layer",
+    "headline": "Find the part that needs attention.",
+    "intro": "A slow workstation, failing drive or undersized server calls for a diagnosis before a purchase. We inspect the equipment, check compatibility and plan repairs or upgrades around the workload.",
+    "summary": "Diagnostics, component upgrades and procurement for workplace and server equipment.",
+    "problem": "Replacing a machine without identifying its bottleneck can leave the original problem in place. We check the symptoms, test the relevant components and compare the practical repair and replacement options.",
+    "outcomes": [
+      "A component-level diagnosis to guide spending",
+      "A compatibility-checked parts list for approved upgrades",
+      "A record of installed hardware for future support and maintenance"
+    ],
+    "groups": [
+      {
+        "title": "Workstations and diagnostics",
+        "items": [
+          "Desktop assembly",
+          "Laptop troubleshooting",
+          "RAM and SSD upgrades",
+          "HDD replacement",
+          "Hardware diagnostics",
+          "Motherboard troubleshooting"
+        ]
+      },
+      {
+        "title": "Server equipment",
+        "items": [
+          "Server hardware installation",
+          "CPU, RAM and storage upgrades",
+          "RAID configuration",
+          "Server rack setup"
+        ]
+      },
+      {
+        "title": "Procurement and care",
+        "items": [
+          "Hardware procurement",
+          "Printers, scanners and UPS solutions",
+          "Hardware AMC"
+        ]
+      }
+    ],
+    "processTitle": "A measured route from symptom to component",
+    "steps": [
+      {
+        "title": "Inspect and diagnose",
+        "body": "Record the system model, usage pattern and symptoms. Check component health, physical fit and available expansion."
+      },
+      {
+        "title": "Specify the change",
+        "body": "Compare suitable parts or replacement options, check compatibility and agree how data will be protected during the work."
+      },
+      {
+        "title": "Install and validate",
+        "body": "Fit approved components, verify recognition and stability, and update the asset and maintenance records."
+      }
+    ],
+    "stack": [
+      "Workstations",
+      "Server racks",
+      "CPU and memory",
+      "SSD and HDD",
+      "RAID",
+      "UPS equipment"
+    ],
+    "faqs": [
+      {
+        "q": "Can you help decide whether to upgrade or replace a PC?",
+        "a": "Yes. The assessment compares the machine's condition, performance bottleneck, expansion limits and the workload it needs to run."
+      },
+      {
+        "q": "What should I provide before requesting server parts?",
+        "a": "Share the model, current configuration, required capacity and the role of the server. Part availability and compatibility are checked before procurement."
+      },
+      {
+        "q": "Can peripherals be included in a maintenance plan?",
+        "a": "Printers, scanners and UPS equipment can be considered when defining the equipment list and maintenance scope. Service terms depend on the agreed devices and coverage."
+      }
+    ],
+    "related": [
+      "support",
+      "servers",
+      "storage"
+    ],
+    "message": "Hello Sentrobyte, I need help with computer hardware or IT equipment.",
+    "diagram": {
+      "title": "A hardware decision path",
+      "nodes": [
+        "Symptom",
+        "Component test",
+        "Compatible part",
+        "Validation"
+      ]
+    },
+    "art": "hardware",
+    "icon": "hardware"
+  },
+  {
+    "slug": "security",
+    "short": "Cybersecurity & firewalls",
+    "title": "Cybersecurity & Firewall Management",
+    "category": "Security & continuity",
+    "kicker": "Network defence",
+    "headline": "Make access rules easier to trust.",
+    "intro": "A firewall policy should explain which business activity it supports. We review permitted traffic, remote access, endpoint controls and logs together so administrators can see the purpose of each control.",
+    "summary": "Firewall policies, endpoint controls and monitoring aligned with business access needs.",
+    "problem": "Exceptions accumulate as teams and applications change. Outdated access rules and scattered logs make it hard to see who can reach sensitive systems or understand why a connection was blocked.",
+    "outcomes": [
+      "Firewall rules mapped to business owners and access needs",
+      "A prioritised list of hardening actions and review findings",
+      "Documented controls and logs to support internal security reviews"
+    ],
+    "groups": [
+      {
+        "title": "Perimeter and access",
+        "items": [
+          "Firewall installation and configuration",
+          "Sophos firewall management",
+          "Firewall policy configuration",
+          "VPN configuration"
+        ]
+      },
+      {
+        "title": "Application and device controls",
+        "items": [
+          "Web filtering",
+          "Application control",
+          "Endpoint security",
+          "Security hardening"
+        ]
+      },
+      {
+        "title": "Assessment and monitoring",
+        "items": [
+          "Vulnerability assessment",
+          "Log monitoring",
+          "Network security reviews",
+          "Security audit support"
+        ]
+      }
+    ],
+    "processTitle": "Trace a permitted business connection",
+    "steps": [
+      {
+        "title": "Map access needs",
+        "body": "Identify the users, devices, applications and data involved in each approved use case."
+      },
+      {
+        "title": "Review and apply controls",
+        "body": "Review current policies and endpoint settings, agree changes with system owners and prepare a rollback plan."
+      },
+      {
+        "title": "Check the evidence",
+        "body": "Test expected access, inspect logs and record the final rules and review dates for the responsible administrator."
+      }
+    ],
+    "stack": [
+      "Sophos Firewall",
+      "VPN",
+      "Endpoint protection",
+      "Firewall policies",
+      "Event logs",
+      "Network segmentation"
+    ],
+    "faqs": [
+      {
+        "q": "Can you review an existing Sophos firewall?",
+        "a": "Yes. The scope may include policies, VPN access, filtering and logging. Share the appliance model and high-level concerns so the review can be scoped."
+      },
+      {
+        "q": "How do you handle changes to live policies?",
+        "a": "We agree the business purpose, affected users, validation steps and rollback plan with the system owner before applying an approved change."
+      },
+      {
+        "q": "Can you help prepare for an internal security audit?",
+        "a": "We can help organise policy records, access reviews, log evidence and remediation priorities. The scope and evidence format are agreed with your audit contact."
+      }
+    ],
+    "related": [
+      "network",
+      "consulting",
+      "storage"
+    ],
+    "message": "Hello Sentrobyte, I would like to discuss firewall and cybersecurity services.",
+    "diagram": {
+      "title": "Control points along a connection",
+      "nodes": [
+        "Managed endpoint",
+        "Identity & VPN",
+        "Firewall policy",
+        "Application logs"
+      ]
+    },
+    "art": "security",
+    "icon": "security"
+  },
+  {
+    "slug": "storage",
+    "short": "Storage & backup",
+    "title": "NAS, Storage & Backup Solutions",
+    "category": "Security & continuity",
+    "kicker": "Data protection",
+    "headline": "Plan the restore before the backup.",
+    "intro": "Shared storage is useful only while people can reach the right files. We design the storage pool, access permissions and recovery path around the files your team needs to keep.",
+    "summary": "Synology NAS, shared storage and recovery workflows for business files.",
+    "problem": "A healthy storage pool does not show whether yesterday's file can be recovered. We separate storage resilience, file history and independent backup copies, then define what a successful restore should look like.",
+    "outcomes": [
+      "Shared folders organised around team responsibilities",
+      "Recovery requirements translated into retention and backup settings",
+      "A documented restore test and a named owner for reviewing backup jobs"
+    ],
+    "groups": [
+      {
+        "title": "Storage foundation",
+        "items": [
+          "Synology NAS deployment",
+          "Storage pool configuration",
+          "RAID management",
+          "Shared folder configuration",
+          "SMB and NFS"
+        ]
+      },
+      {
+        "title": "Access and migration",
+        "items": [
+          "User permissions",
+          "Remote access",
+          "Data migration"
+        ]
+      },
+      {
+        "title": "Protection and recovery",
+        "items": [
+          "Snapshot configuration",
+          "Hyper Backup",
+          "Replication",
+          "Backup monitoring",
+          "Storage maintenance"
+        ]
+      }
+    ],
+    "processTitle": "Design a recovery path you can rehearse",
+    "steps": [
+      {
+        "title": "Define what matters",
+        "body": "List shared folders, file owners, retention needs and acceptable data loss for each workload."
+      },
+      {
+        "title": "Build the copy path",
+        "body": "Configure storage, permissions and snapshots, then choose a separate backup destination that fits the recovery requirements."
+      },
+      {
+        "title": "Rehearse a restore",
+        "body": "Recover representative files to an agreed location, confirm access with the owner and record how to repeat the exercise."
+      }
+    ],
+    "stack": [
+      "Synology NAS",
+      "RAID",
+      "SMB",
+      "NFS",
+      "Snapshots",
+      "Hyper Backup",
+      "Replication"
+    ],
+    "faqs": [
+      {
+        "q": "Does RAID cover accidental file deletion?",
+        "a": "RAID can maintain access when a drive fails, depending on the array. Deleted or overwritten files require appropriate version history or a recoverable backup copy."
+      },
+      {
+        "q": "Can you migrate existing shared folders?",
+        "a": "Yes. We map the existing folders, permissions and applications using them, then plan the copy, validation and switch-over."
+      },
+      {
+        "q": "How do we check whether a backup is usable?",
+        "a": "Agree a representative recovery scenario, restore the selected data to a separate location and have the owner verify its contents and access. Record the result for the next review."
+      }
+    ],
+    "related": [
+      "servers",
+      "cloud",
+      "consulting"
+    ],
+    "message": "Hello Sentrobyte, I would like to discuss NAS storage, backup and recovery.",
+    "diagram": {
+      "title": "From a shared file to a verified copy",
+      "nodes": [
+        "Shared folder",
+        "Snapshot",
+        "Separate backup",
+        "Test restore"
+      ]
+    },
+    "art": "storage",
+    "icon": "storage"
+  },
+  {
+    "slug": "web",
+    "short": "Web development",
+    "title": "Website & Web Application Development",
+    "category": "Digital solutions",
+    "kicker": "Digital experiences",
+    "headline": "Build around the task on screen.",
+    "intro": "A website may need to explain a service, sell a product or give staff a place to work. We identify the visitor's main task and carry it through the interface, data model and deployment.",
+    "summary": "Business websites, customer portals and web applications built around user journeys.",
+    "problem": "A beautiful interface can still leave a visitor unsure what to do next. We connect each page or screen to a clear user action and the information or backend service it requires.",
+    "outcomes": [
+      "A navigation and content structure tied to real user tasks",
+      "Responsive screens and forms with defined loading and error states",
+      "A documented route from development through release and maintenance"
+    ],
+    "groups": [
+      {
+        "title": "Business websites",
+        "items": [
+          "Corporate websites",
+          "Business websites",
+          "Landing pages",
+          "Portfolio websites",
+          "E-commerce websites"
+        ]
+      },
+      {
+        "title": "Applications and portals",
+        "items": [
+          "Custom web applications",
+          "Business portals",
+          "Admin dashboards",
+          "Database-driven applications"
+        ]
+      },
+      {
+        "title": "Deployment and care",
+        "items": [
+          "Domain and DNS configuration",
+          "SSL setup",
+          "Website deployment",
+          "Website maintenance",
+          "Migration and performance optimization"
+        ]
+      }
+    ],
+    "processTitle": "Take one user journey from sketch to release",
+    "steps": [
+      {
+        "title": "Map the journey",
+        "body": "Identify the audience, the decision they need to make and the content or data needed at each step."
+      },
+      {
+        "title": "Design and build",
+        "body": "Prototype key screens, confirm content and implement the interface, forms and required backend integrations."
+      },
+      {
+        "title": "Release and maintain",
+        "body": "Check the journeys at different screen sizes, configure domain and HTTPS, then document updates and ongoing maintenance."
+      }
+    ],
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Node.js",
+      "Python",
+      "Databases",
+      "APIs"
+    ],
+    "faqs": [
+      {
+        "q": "Can a business website include a customer portal?",
+        "a": "Yes. Public pages and signed-in workflows can be scoped together. We first outline access roles, the data each user needs and the systems involved."
+      },
+      {
+        "q": "Can you move an existing website?",
+        "a": "We can inventory pages, domains, data and integrations, then plan migration, redirects and verification before switching traffic."
+      },
+      {
+        "q": "What should I prepare for a first discussion?",
+        "a": "Bring the purpose of the site, examples of key visitor tasks, existing content and any business systems that need to exchange data with it."
+      }
+    ],
+    "related": [
+      "cloud",
+      "automation",
+      "security"
+    ],
+    "message": "Hello Sentrobyte, I am interested in website or web application development.",
+    "diagram": {
+      "title": "A web application request",
+      "nodes": [
+        "Browser interface",
+        "Application logic",
+        "Data store",
+        "User response"
+      ]
+    },
+    "art": "web",
+    "icon": "web"
+  },
+  {
+    "slug": "cloud",
+    "short": "Cloud & hosting",
+    "title": "Cloud & Hosting Solutions",
+    "category": "Infrastructure",
+    "kicker": "Cloud infrastructure",
+    "headline": "Move the workload with a plan.",
+    "intro": "A cloud deployment brings compute, network access, data and recovery together. We size the environment around the application and map the cutover so its owner knows what to check before traffic moves.",
+    "summary": "Cloud hosting, hybrid infrastructure and planned migrations for business workloads.",
+    "problem": "A migrated application may still rely on a database, DNS entry or file share at its old location. We map these dependencies and define what must work at the destination before scheduling the move.",
+    "outcomes": [
+      "A hosting design based on workload and operational needs",
+      "A cutover checklist with rollback and verification steps",
+      "Defined responsibility for monitoring, access and recovery"
+    ],
+    "groups": [
+      {
+        "title": "Cloud foundations",
+        "items": [
+          "AWS solutions",
+          "DigitalOcean",
+          "Linux cloud servers",
+          "Windows cloud servers",
+          "Cloud deployment"
+        ]
+      },
+      {
+        "title": "Applications and migration",
+        "items": [
+          "Application hosting",
+          "Database deployment",
+          "Cloud migration",
+          "Hybrid cloud infrastructure"
+        ]
+      },
+      {
+        "title": "Operations and protection",
+        "items": [
+          "Backup and recovery",
+          "Server monitoring",
+          "Cloud security"
+        ]
+      }
+    ],
+    "processTitle": "From dependency map to cloud handover",
+    "steps": [
+      {
+        "title": "Profile the workload",
+        "body": "Record application dependencies, operating system, storage use, traffic pattern and data sensitivity."
+      },
+      {
+        "title": "Stage the destination",
+        "body": "Provision the environment, configure access and monitoring, and validate the application with representative data."
+      },
+      {
+        "title": "Plan the switch",
+        "body": "Agree the change window, final data sync and rollback criteria. Check the running service and hand over operational notes."
+      }
+    ],
+    "stack": [
+      "AWS",
+      "DigitalOcean",
+      "Linux",
+      "Windows Server",
+      "DNS",
+      "Databases",
+      "Cloud backups"
+    ],
+    "faqs": [
+      {
+        "q": "How do you choose between AWS and DigitalOcean?",
+        "a": "We compare workload requirements, operating skills, database needs, recovery options and cost considerations. Provider selection is part of the design discussion."
+      },
+      {
+        "q": "Can some workloads stay in the office?",
+        "a": "Yes. A hybrid design can link selected on-premises services with cloud-hosted applications. Network access, identity, latency and recovery dependencies need to be reviewed together."
+      },
+      {
+        "q": "Can you quote cloud running costs before sizing?",
+        "a": "The estimate depends on compute, storage, bandwidth, backup retention and other provider charges. We collect those inputs before discussing a costed design."
+      }
+    ],
+    "related": [
+      "servers",
+      "storage",
+      "web"
+    ],
+    "message": "Hello Sentrobyte, I need help with cloud hosting or workload migration.",
+    "diagram": {
+      "title": "A typical hosted application",
+      "nodes": [
+        "DNS",
+        "Cloud network",
+        "Application server",
+        "Database & backup"
+      ]
+    },
+    "art": "cloud",
+    "icon": "cloud"
+  },
+  {
+    "slug": "automation",
+    "short": "Software, AI & automation",
+    "title": "Software, AI & Automation Solutions",
+    "category": "Digital solutions",
+    "kicker": "Connected workflows",
+    "headline": "Give repetitive work a clear route.",
+    "intro": "The best place to start is one task that people repeat. We map its inputs, business rules and exceptions, then connect the tools and decisions that move it to completion.",
+    "summary": "Custom business software, integrations and AI-assisted workflows with human review.",
+    "problem": "Copying the same data between forms, spreadsheets and business systems creates rework and obscures ownership. We trace the original record, the decisions it supports and the point where a person should intervene.",
+    "outcomes": [
+      "A workflow with explicit triggers, owners and exception handling",
+      "Shared data definitions across connected business systems",
+      "Review checkpoints for AI-generated or uncertain outputs"
+    ],
+    "groups": [
+      {
+        "title": "Business applications",
+        "items": [
+          "Custom software development",
+          "CRM implementation",
+          "ERP implementation",
+          "HR and employee management applications",
+          "Inventory and asset management"
+        ]
+      },
+      {
+        "title": "Connected data",
+        "items": [
+          "API integrations",
+          "Database integrations",
+          "Document and data processing",
+          "Reporting and business intelligence"
+        ]
+      },
+      {
+        "title": "Intelligent workflows",
+        "items": [
+          "AI chatbots",
+          "AI assistants",
+          "Business workflow automation"
+        ]
+      }
+    ],
+    "processTitle": "Turn a manual handoff into a reviewed workflow",
+    "steps": [
+      {
+        "title": "Observe the task",
+        "body": "Map the current sequence with the people doing the work, including unusual cases and manual corrections."
+      },
+      {
+        "title": "Connect a small pilot",
+        "body": "Define the data contract and build one end-to-end path with sample records, review points and visible failure states."
+      },
+      {
+        "title": "Validate and extend",
+        "body": "Compare results with the current process, refine handling for exceptions and document how the workflow can be paused or rerun."
+      }
+    ],
+    "stack": [
+      "APIs",
+      "Python",
+      "Node.js",
+      "Databases",
+      "CRM and ERP systems",
+      "LLM APIs",
+      "Automation frameworks"
+    ],
+    "faqs": [
+      {
+        "q": "Does a workflow need AI?",
+        "a": "Many tasks can use ordinary rules and integrations. AI is useful when the work involves language, unstructured documents or variable inputs, with appropriate review."
+      },
+      {
+        "q": "Can you connect our existing CRM or ERP?",
+        "a": "We check the product's available APIs, credentials, permissions and data formats, then scope the records and actions that can be integrated."
+      },
+      {
+        "q": "What happens when an AI result is uncertain?",
+        "a": "During design we define when to flag an item for human review, how to retain the underlying input and which actions require explicit approval."
+      }
+    ],
+    "related": [
+      "web",
+      "cloud",
+      "consulting"
+    ],
+    "message": "Hello Sentrobyte, I would like to discuss AI and business automation solutions.",
+    "diagram": {
+      "title": "A reviewed automation loop",
+      "nodes": [
+        "Incoming record",
+        "Rules or AI",
+        "Human review",
+        "Business system"
+      ]
+    },
+    "art": "automation",
+    "icon": "automation"
+  },
+  {
+    "slug": "consulting",
+    "short": "IT consulting & audit",
+    "title": "IT Consulting, Audit & Compliance",
+    "category": "Advisory",
+    "kicker": "Technology planning",
+    "headline": "Know what to change first.",
+    "intro": "A useful technology assessment ends with decisions someone can own. We organise the current infrastructure, access controls and recovery evidence into a prioritised plan for the next stage of work.",
+    "summary": "Infrastructure assessments, readiness reviews and practical technology roadmaps.",
+    "problem": "An asset list, a set of policies and a procurement request can describe three different versions of the same environment. We reconcile records with system owners and make gaps visible before recommending investment.",
+    "outcomes": [
+      "A documented view of systems, access and operational dependencies",
+      "Prioritised findings linked to evidence, owners and next actions",
+      "An upgrade and procurement roadmap grounded in business needs"
+    ],
+    "groups": [
+      {
+        "title": "Assess the environment",
+        "items": [
+          "IT infrastructure assessment",
+          "IT security assessment",
+          "IT asset audits",
+          "User access audits",
+          "Backup and recovery reviews",
+          "Security reviews"
+        ]
+      },
+      {
+        "title": "Document and prepare",
+        "items": [
+          "Network architecture documentation",
+          "IT policies and SOPs",
+          "ISO 27001 readiness support"
+        ]
+      },
+      {
+        "title": "Plan investment",
+        "items": [
+          "IT procurement consulting",
+          "Technology upgrade planning"
+        ]
+      }
+    ],
+    "processTitle": "Turn observations into an owned action plan",
+    "steps": [
+      {
+        "title": "Set the review boundary",
+        "body": "Agree the business objective, systems in scope, stakeholders and evidence available for review."
+      },
+      {
+        "title": "Reconcile the evidence",
+        "body": "Review inventories, network diagrams, access lists and recovery procedures with the people responsible for them."
+      },
+      {
+        "title": "Prioritise and assign",
+        "body": "Separate immediate issues from planned improvements. Record the action, owner, dependency and evidence needed to close each finding."
+      }
+    ],
+    "stack": [
+      "Asset registers",
+      "Network diagrams",
+      "Access matrices",
+      "Recovery plans",
+      "Policy and SOP libraries",
+      "ISO 27001 readiness"
+    ],
+    "faqs": [
+      {
+        "q": "What is included in ISO 27001 readiness support?",
+        "a": "We can help scope a readiness review, organise available evidence and document gaps and next actions. Formal certification is a separate process carried out by an accredited certification body."
+      },
+      {
+        "q": "Do we need complete documentation before a review?",
+        "a": "Bring the records you have and identify the people who own the systems. Missing or conflicting documentation can be recorded as part of the assessment."
+      },
+      {
+        "q": "Can a review help prioritise hardware purchases?",
+        "a": "Yes. We compare current capacity, lifecycle concerns, service dependencies and planned workloads to help sequence upgrades and procurement."
+      }
+    ],
+    "related": [
+      "network",
+      "security",
+      "storage"
+    ],
+    "message": "Hello Sentrobyte, I would like to discuss an IT assessment and technology roadmap.",
+    "diagram": {
+      "title": "A finding through to closure",
+      "nodes": [
+        "Evidence",
+        "Finding",
+        "Assigned action",
+        "Closure review"
+      ]
+    },
+    "art": "consulting",
+    "icon": "consulting"
+  }
+]

@@ -1,0 +1,508 @@
+/* Shared motion controls, projected globe and technical drawings. */
+.orbital-console,
+.nx-hero-inner > * {
+  min-width: 0;
+}
+.orbital-field {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.orbital-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 5%;
+}
+.motion-control {
+  display: inline-flex;
+  gap: 0.5em;
+  align-items: center;
+  min-height: 40px;
+  padding: 7px 13px;
+  color: #c7e3ea;
+  background: #0c2031;
+  border: 1px solid #345467;
+  border-radius: 30px;
+  font: 500 0.78rem var(--body);
+  cursor: pointer;
+}
+.motion-control:disabled {
+  color: #b1c4d4;
+  cursor: default;
+}
+.nx-hero {
+  background:
+    radial-gradient(ellipse at 88% 32%, #12475572, transparent 38%),
+    radial-gradient(
+      ellipse at 62% 40%,
+      #152a4e 0%,
+      #0a182a 40%,
+      transparent 72%
+    ),
+    #07111f;
+}
+.nx-hero > .atmosphere {
+  opacity: 0.45;
+  z-index: -1;
+}
+.nx-grid-field::before,
+.nx-grid-field::after {
+  content: '';
+  position: absolute;
+  inset: 5% 0 15% 52%;
+  border: 1px solid #5eafc565;
+  transform: skewY(-18deg);
+  border-right: 0;
+  mask-image: linear-gradient(90deg, transparent, #000);
+}
+.nx-grid-field::after {
+  inset: 20% 7% 6% 60%;
+}
+.nx-hero-copy h1 em {
+  background-image: linear-gradient(
+    105deg,
+    #a6fff1 0%,
+    #56dce6 50%,
+    #6baeff 94%
+  );
+}
+#ecosystem {
+  scroll-margin-top: 8px;
+}
+.division-relations {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin: 14px 0 17px;
+}
+.division-relations small {
+  width: 100%;
+  color: #b1c8d4;
+  font-size: 0.72rem;
+}
+.division-relations a {
+  color: #abf1e8;
+  font-size: 0.83rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.footer-motto {
+  display: block;
+  color: #c6f2ef;
+  margin: 14px 0;
+}
+.industry-index a {
+  position: relative;
+  transition:
+    background 0.22s,
+    color 0.22s;
+}
+.industry-index a:hover,
+.industry-index a:focus-visible {
+  background: #15333f;
+  color: #b3fff1;
+}
+.tech-cloud span {
+  border-top-color: #447181;
+}
+.lab-grid {
+  grid-template-columns: minmax(0, 1.42fr) minmax(0, 1fr);
+}
+.lab-workspace {
+  align-items: stretch;
+  min-width: 0;
+  padding: clamp(12px, 2vw, 28px);
+  background:
+    radial-gradient(ellipse at 18% 30%, #173747 0, transparent 70%), #0a1929;
+}
+.lab-grid .lab-inspector {
+  min-width: 0;
+}
+.bench {
+  width: 100%;
+  min-width: 0;
+  align-self: center;
+  --ink: var(--lab-accent, #87e5ea);
+}
+.bench header {
+  display: block;
+  position: static;
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  margin: 0 0 14px;
+}
+.bench header span {
+  font: 600 0.69rem var(--body);
+  color: var(--ink);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+.bench header h3 {
+  font: 500 clamp(1.45rem, 2.2vw, 2.2rem)/1.12 var(--heading);
+  color: #f3f7fc;
+  margin: 6px 0;
+}
+.technical-plate {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #395469;
+  border-radius: 7px;
+  box-shadow: inset 0 0 40px #05101b91;
+  background-color: #071523;
+  background-image:
+    linear-gradient(#283f542e 1px, transparent 1px),
+    linear-gradient(90deg, #283f542e 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+.technical-plate text {
+  fill: #d8e9f1;
+  font: 500 12px var(--body);
+  letter-spacing: 0;
+}
+.technical-plate .plate-caption {
+  fill: #a7c3d3;
+  font: 500 12.5px var(--heading);
+}
+.plate-frame rect {
+  fill: #182e3a38;
+  stroke: #4d687e;
+  stroke-dasharray: 3 4;
+}
+.plate-frame .plate-caption {
+  font-size: 10px;
+  letter-spacing: 1.6px;
+  fill: var(--ink);
+}
+.plate-tile rect,
+.rack-unit rect,
+.drive-bay rect,
+.board-part rect,
+.browser-window rect {
+  fill: #122b3a;
+  stroke: #526f80;
+  stroke-width: 1.3;
+}
+.plate-tile svg {
+  color: #9bb9c9;
+}
+.plate-tile.lit rect,
+.rack-unit.lit rect,
+.drive-bay.lit rect,
+.board-part.lit rect {
+  stroke: var(--ink);
+  fill: #1d3c47;
+}
+.plate-tile.lit svg {
+  color: var(--ink);
+}
+.wire path {
+  fill: none;
+  stroke: #496579;
+  stroke-width: 1.4;
+}
+.wire.lit path {
+  stroke: var(--ink);
+  opacity: 0.55;
+}
+.wire .packet {
+  stroke: white !important;
+  stroke-width: 3;
+  stroke-dasharray: 5 95;
+  opacity: 0.9 !important;
+  animation: packet-run 2.5s linear infinite;
+}
+.wire.cut path {
+  stroke: #f5a28f;
+  stroke-dasharray: 3 6;
+}
+.rack-unit path,
+.drive-bay path,
+.browser-window path,
+.board-trace {
+  fill: none;
+  stroke: #618da3;
+  stroke-width: 1.2;
+}
+.rack-unit circle,
+.drive-bay circle,
+.browser-window circle {
+  fill: #7d9bad;
+}
+.rack-unit.lit circle,
+.drive-bay.lit circle,
+.check-row.lit circle {
+  fill: var(--ink);
+}
+.check-row circle {
+  fill: #142b3c;
+  stroke: #588294;
+}
+.board-part {
+  transition: transform 0.55s ease;
+}
+.board-part circle {
+  stroke: var(--ink);
+  fill: #162a37;
+}
+.risk-cell {
+  fill: #193948;
+  stroke: #485c70;
+}
+.risk-cell.flagged {
+  fill: #935a36;
+  stroke: #ffc897;
+}
+.bench-actions,
+.bench-stages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0;
+}
+.bench-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.lab .bench-stages button,
+.lab .bench-actions button {
+  min-height: 36px;
+  font-size: 0.79rem;
+}
+.lab .bench-stages button[aria-pressed='true'] {
+  color: #071624;
+  background: var(--ink);
+  border-color: var(--ink);
+}
+.bench > p {
+  color: #c7d9e2;
+  line-height: 1.55;
+  margin: 13px 0 0;
+  font-size: 0.91rem;
+  min-height: 3.1em;
+}
+.bench > p strong {
+  color: #edf7f9;
+}
+.selection-model {
+  padding: 12px 0 20px;
+  display: grid;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  justify-items: stretch;
+}
+.selection-model > * {
+  max-width: 100%;
+  min-width: 0;
+}
+.selection-model .lab-flow {
+  flex-wrap: wrap;
+}
+.selection-model .ops-model h3,
+.selection-model .blueprint-model h3 {
+  font-size: 1.05rem;
+}
+.selection-model .host-map {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 88px), 1fr));
+}
+.lab .selection-model .host-map button {
+  padding: 6px;
+}
+.nx-selector button:focus-visible,
+.bench button:focus-visible,
+.motion-control:focus-visible,
+a:focus-visible {
+  outline: 2px solid #b6ffe9;
+  outline-offset: 3px;
+}
+@keyframes packet-run {
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+@keyframes instrument-in {
+  from {
+    opacity: 0.45;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes visual-swap {
+  from {
+    opacity: 0.5;
+    transform: scale(1.035);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes signal-in {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+  .nx-hero-copy {
+    animation: instrument-in 0.7s ease both;
+  }
+  .nx-division-art {
+    animation: visual-swap 0.43s ease-out both;
+  }
+  .mega {
+    animation: services-fade 0.16s ease-out;
+  }
+  @keyframes services-fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .main-nav.expanded {
+    animation: instrument-in 0.21s ease-out;
+  }
+  .architecture-chain.reveal-play,
+  .steps li.reveal-play {
+    position: relative;
+  }
+  .architecture-chain.reveal-play::after,
+  .steps li.reveal-play::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, #12b8a6, transparent);
+    transform-origin: left;
+    animation: signal-in 0.85s ease both;
+  }
+  .steps li:nth-child(even)::after {
+    animation-delay: 0.12s;
+  }
+  @view-transition {
+    navigation: auto;
+  }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 0.16s;
+  }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .nx-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px #00c8e833;
+  }
+  .service-card:hover .card-art img {
+    transform: perspective(700px) scale(1.045) rotateX(2deg);
+  }
+}
+@media (min-width: 951px) {
+  .lab-consulting .lab-grid,
+  .lab-web .lab-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.42fr);
+  }
+}
+@media (max-width: 950px) {
+  .lab-grid,
+  .lab-web .lab-grid,
+  .lab-consulting .lab-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .selection-model {
+    max-width: 620px;
+  }
+}
+@media (max-width: 600px) {
+  .orbital-toolbar {
+    justify-content: center;
+  }
+  .lab-workspace,
+  .lab-inspector {
+    padding: 14px;
+  }
+  .bench-actions button,
+  .lab .bench-stages button,
+  .lab .lab-controls button {
+    min-height: 42px;
+  }
+  .technical-plate {
+    width: 100%;
+  }
+  .selection-model .board-model,
+  .selection-model .lab-flow {
+    width: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+html[data-motion='paused'] *,
+html[data-motion='paused'] *::after,
+html[data-motion='paused'] *::before {
+  animation-play-state: paused !important;
+  transition-duration: 0s !important;
+  scroll-behavior: auto !important;
+}
+html[data-motion='paused'] .reveal-play,
+html[data-motion='paused'] .nx-hero-copy,
+html[data-motion='paused'] .nx-division-art,
+html[data-motion='paused'] .mega {
+  animation: none !important;
+}
+
+.plate-scroll {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+.plate-scroll.zoomed .technical-plate {
+  width: max(100%, 740px);
+  max-width: none;
+}
+.lab .drawing-zoom {
+  display: none;
+}
+@media (max-width: 700px) {
+  .lab .drawing-zoom {
+    display: inline-flex;
+  }
+}
+@media (min-width: 721px) {
+  .nx-selector button {
+    min-height: 44px;
+  }
+}
+@media (max-width: 720px) {
+  .nx-selector button {
+    min-height: 44px;
+  }
+}
+
+.lab-grid .lab-workspace {
+  background-size: cover;
+}

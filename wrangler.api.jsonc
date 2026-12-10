@@ -1,0 +1,20 @@
+{
+  "name": "sentrobyte-api",
+  "main": "worker/api.js",
+  "compatibility_date": "2026-02-01",
+  "workers_dev": true,
+  "minify": true,
+  // To receive enquiries in D1, uncomment this block and insert your database ID.
+  // "d1_databases": [
+  //   {
+  //     "binding": "ENQUIRIES",
+  //     "database_name": "sentrobyte-enquiries",
+  //     "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+  //   }
+  // ],
+  "vars": {
+    "ALLOWED_ORIGIN": "",
+    "AI_BASE_URL": "",
+    "AI_MODEL": ""
+  }
+}

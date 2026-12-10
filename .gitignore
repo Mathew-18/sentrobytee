@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.next-pages/
+dist/
+.env*
+!.env.example
+*.tsbuildinfo
+.sites-runtime/
+*.log
+
+
+.dev.vars*
+.wrangler/
+.openai/
+/SENTROBYTE_COMPLETE_WEBSITE.zip

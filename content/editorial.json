@@ -1,0 +1,189 @@
+{
+  "industries": [
+    {
+      "slug": "software-companies",
+      "title": "IT and software companies",
+      "challenge": "Developers need production-like environments, while support staff and contractors need carefully scoped access to the same infrastructure.",
+      "approach": "Separate development, staging and production networks. Give each environment its own access policy, deployment notes and recovery procedure.",
+      "services": ["network", "servers", "cloud", "security"]
+    },
+    {
+      "slug": "startups",
+      "title": "Startups",
+      "challenge": "A small team can outgrow a founder-managed website, shared passwords and an informal device setup before it has a dedicated IT role.",
+      "approach": "Start with a launch-ready website, a device inventory and individual accounts. Document the handover so the next hire can take ownership.",
+      "services": ["web", "support", "cloud"]
+    },
+    {
+      "slug": "small-medium-businesses",
+      "title": "Small and medium businesses",
+      "challenge": "A failing workstation or missing shared file can interrupt billing, deliveries and customer enquiries at the same time.",
+      "approach": "Identify the systems each team depends on, prioritise maintenance by business impact and test how staff would retrieve a lost file.",
+      "services": ["support", "hardware", "storage", "consulting"]
+    },
+    {
+      "slug": "corporate-offices",
+      "title": "Corporate offices",
+      "challenge": "Meeting rooms, guest devices and staff across multiple floors compete for coverage and need different levels of network access.",
+      "approach": "Map coverage around occupied workspaces, separate guest traffic and document network ports, wireless settings and user onboarding.",
+      "services": ["network", "security", "support"]
+    },
+    {
+      "slug": "education-training",
+      "title": "Education and training",
+      "challenge": "Shared labs need consistent software across machines. Wireless demand peaks when a class begins and student access changes with each intake.",
+      "approach": "Define repeatable lab setups, separate staff and student access, and plan wireless capacity around the rooms and timetables in use.",
+      "services": ["support", "hardware", "network", "servers"]
+    },
+    {
+      "slug": "healthcare",
+      "title": "Healthcare",
+      "challenge": "Reception and care teams share workstations and files across shifts, making clear account ownership and reliable access especially important.",
+      "approach": "Map access by job role, separate staff and guest networks, and agree a recovery test for the administrative records included in the scope.",
+      "services": ["security", "storage", "network", "consulting"]
+    },
+    {
+      "slug": "retail-ecommerce",
+      "title": "Retail and e-commerce",
+      "challenge": "Stock changes in a shop may reach its online catalogue only after someone updates a second system by hand.",
+      "approach": "Map how products, orders and stock move between systems. Connect available APIs and send mismatches to a staff review queue.",
+      "services": ["web", "automation", "cloud", "network"]
+    },
+    {
+      "slug": "professional-services",
+      "title": "Professional services",
+      "challenge": "Client files pass between project teams and external reviewers. Old permissions can outlast an engagement, and the latest document can be hard to find.",
+      "approach": "Organise shared folders by engagement, assign access owners and define an archive and restore process for completed work.",
+      "services": ["storage", "security", "support", "consulting"]
+    },
+    {
+      "slug": "manufacturing-operations",
+      "title": "Manufacturing and operations",
+      "challenge": "Office teams and shift supervisors need current inventory and maintenance records, often across separate buildings and inconsistent connections.",
+      "approach": "Survey business-network coverage, catalogue equipment and agree change windows around shifts. Design reporting around the records operators already maintain.",
+      "services": ["network", "hardware", "automation", "consulting"]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "office-network-infrastructure",
+      "title": "Office network infrastructure setup",
+      "art": "network",
+      "category": "Infrastructure",
+      "brief": "This concept project explores how a new office could connect desks, meeting rooms and visitors across one floor.",
+      "design": "Plot access points against the floor plan, trace each wired run to a labelled switch port and separate business devices from guest traffic. Walk through the occupied areas to check coverage before handover.",
+      "deliverables": ["Floor plan with cable and access point locations", "Switch port map and network segmentation plan", "Coverage and handover checklist"],
+      "services": ["network", "hardware", "security"]
+    },
+    {
+      "slug": "firewall-network-security",
+      "title": "Firewall and network security implementation",
+      "art": "security",
+      "category": "Security",
+      "brief": "A sample solution for an office that needs separate access for staff, contractors and remote workers.",
+      "design": "Map the applications each group uses, translate those needs into firewall policies and define remote access. Review expected traffic with the system owner and document how to reverse a change.",
+      "deliverables": ["Application access matrix", "Firewall policy and VPN design", "Change review and rollback checklist"],
+      "services": ["security", "network", "consulting"]
+    },
+    {
+      "slug": "linux-server-deployment",
+      "title": "Linux server deployment",
+      "art": "servers",
+      "category": "Infrastructure",
+      "brief": "A concept project for hosting an internal business application on a maintained Linux server.",
+      "design": "Choose a supported distribution, assign service accounts and prepare the web and database services. Record how to restart the application, find its logs and recover its configuration.",
+      "deliverables": ["Server build specification", "Service and permission inventory", "Operations and recovery runbook"],
+      "services": ["servers", "security", "support"]
+    },
+    {
+      "slug": "nas-storage-backup",
+      "title": "NAS storage and backup implementation",
+      "art": "storage",
+      "category": "Storage",
+      "brief": "This sample solution follows a shared file from a department folder on a NAS through backup and restoration.",
+      "design": "Set folder ownership and quotas, choose snapshot retention and send a separate backup to an agreed destination. Restore a selected file into a test folder and have its owner verify the contents.",
+      "deliverables": ["Storage layout and folder access map", "Backup destination and retention plan", "File restoration test record template"],
+      "services": ["storage", "network", "consulting"]
+    },
+    {
+      "slug": "corporate-website",
+      "title": "Corporate website development",
+      "art": "web",
+      "category": "Development",
+      "brief": "A demonstration project for a service company that wants visitors to find the right offering and send a useful enquiry.",
+      "design": "Organise pages around buyer questions, design mobile and desktop layouts and validate the enquiry journey with a test recipient. Prepare the domain, deployment and content handover.",
+      "deliverables": ["Service-led sitemap and page designs", "Accessible enquiry form and delivery checks", "Launch and content editing guide"],
+      "services": ["web", "cloud"]
+    },
+    {
+      "slug": "cloud-server-deployment",
+      "title": "Cloud server deployment",
+      "art": "cloud",
+      "category": "Cloud",
+      "brief": "A concept deployment for moving an application and its database from a single office server to cloud hosting.",
+      "design": "Inventory dependencies, estimate resources and rehearse migration against a test environment. Define the backup, DNS cutover, verification and rollback steps before choosing a launch window.",
+      "deliverables": ["Cloud resource and dependency map", "Migration and DNS cutover plan", "Monitoring and recovery checklist"],
+      "services": ["cloud", "servers", "storage"]
+    },
+    {
+      "slug": "business-workflow-automation",
+      "title": "Business workflow automation",
+      "art": "automation",
+      "category": "Automation",
+      "brief": "This sample solution turns an emailed purchase request into a trackable approval and inventory update.",
+      "design": "Capture a structured request, route it to the appropriate approver and record the decision. Detect duplicate events and route incomplete requests to a person before updating inventory.",
+      "deliverables": ["Request-to-approval workflow map", "Integration and field mapping specification", "Exception handling and user acceptance scenarios"],
+      "services": ["automation", "web", "consulting"]
+    }
+  ],
+  "technologies": [
+    {
+      "title": "Networking",
+      "description": "Connect desks, wireless devices and offices with switching, routing and clear boundaries between traffic types.",
+      "items": ["Cisco", "TP-Link", "Ubiquiti", "Ethernet", "Wi-Fi", "VLANs", "LAN and WAN"],
+      "services": ["network"]
+    },
+    {
+      "title": "Cybersecurity",
+      "description": "Use firewall policy, endpoint protection and remote access controls to govern how people and applications reach business systems.",
+      "items": ["Sophos Firewall", "VPNs", "Web filtering", "Application control", "Endpoint security", "Log monitoring"],
+      "services": ["security", "consulting"]
+    },
+    {
+      "title": "Operating systems",
+      "description": "Manage user workstations and server environments through account administration, service configuration and planned maintenance.",
+      "items": ["Windows", "Windows Server", "Ubuntu", "Debian", "Linux", "Active Directory", "Group Policy"],
+      "services": ["support", "servers"]
+    },
+    {
+      "title": "Servers and virtualization",
+      "description": "Plan host capacity and virtual machine placement around workload dependencies, migration windows and recovery needs.",
+      "items": ["VMware ESXi", "Proxmox VE", "Hyper-V", "Virtual machines"],
+      "services": ["servers", "hardware"]
+    },
+    {
+      "title": "Storage and backup",
+      "description": "Bring shared folders, access permissions, storage redundancy and separately restorable backups into one storage plan.",
+      "items": ["Synology NAS", "RAID", "SMB", "NFS", "Snapshots", "Hyper Backup", "Replication"],
+      "services": ["storage"]
+    },
+    {
+      "title": "Cloud and hosting",
+      "description": "Choose compute, database and backup resources around an application's requirements and the team's operating model.",
+      "items": ["AWS", "DigitalOcean", "Linux cloud servers", "Windows cloud servers", "Hybrid cloud"],
+      "services": ["cloud", "servers"]
+    },
+    {
+      "title": "Web and application development",
+      "description": "Build interfaces, server-side services and database integrations for websites, portals and internal business applications.",
+      "items": ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "Node.js", "Python", "SQL databases", "APIs"],
+      "services": ["web", "automation"]
+    },
+    {
+      "title": "Automation and AI",
+      "description": "Connect applications through defined events and add assisted document processing where a person can review uncertain results.",
+      "items": ["AI integrations", "Automation frameworks", "Webhooks", "Intelligent workflows", "Document processing", "Business intelligence"],
+      "services": ["automation"]
+    }
+  ]
+}

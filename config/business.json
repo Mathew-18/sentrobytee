@@ -1,0 +1,20 @@
+{
+  "name": "Sentrobyte",
+  "tagline": "Your Central Technology Partner",
+  "logo": "/brand/sentrobyte.webp",
+  "favicon": "/brand/favicon.png",
+  "whatsapp": "+918825477751",
+  "email": "",
+  "address": "",
+  "socialLinks": {},
+  "seo": {
+    "title": "Sentrobyte | IT Infrastructure, Cybersecurity, Cloud & Technology Solutions",
+    "description": "Explore Sentrobyte’s IT support, network infrastructure, cybersecurity, server management, web development, cloud hosting and AI automation services for businesses."
+  },
+  "ai": {
+    "provider": "OpenAI-compatible Chat Completions",
+    "baseUrlVariable": "AI_BASE_URL",
+    "keyVariable": "AI_API_KEY",
+    "modelVariable": "AI_MODEL"
+  }
+}
